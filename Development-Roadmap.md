@@ -11,7 +11,12 @@ MOBA Manager is currently in active development, with a focus on refining gamepl
 
 ## Milestones
 
-Comming at some pint :-)
+### [Playable](https://github.com/CarlsnOP/moba-manager/milestone/1)
+ > For the milestone "playable," the goal is to have a fully functioning version of the game that includes the core gameplay mechanics, allowing players to experience the main features even if additional content and polish are needed later.
+
+### [Beta Launch](https://github.com/CarlsnOP/moba-manager/milestone/2)
+ > For the "Beta Launch" milestone, the focus shifts to refining the game, adding additional features, improving stability, and ensuring that the game provides a polished experience that’s ready for wider testing by a broader audience.
+ 
 
 ## Contributions Needed
 
