@@ -1,5 +1,3 @@
-# Welcome to MOBA Manager!
-
 <img src="https://github.com/user-attachments/assets/46f56056-fe55-430e-aa6f-ef84469ebe1e" width="500"  />
 
 This is the official Wiki for **MOBA Manager**, an open-source idle strategy game with a quirky, cartoonish style inspired by classic MOBA games like League of Legends and Dota 2. Here, you can find everything you need to know about the game, including gameplay mechanics, heroes, items, and how you can contribute to the project.
