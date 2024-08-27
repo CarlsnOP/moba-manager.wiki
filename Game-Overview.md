@@ -1,3 +1,5 @@
+##What is MOBA Manager?
+
 MOBA Manager is an idle strategy game where players take on the role of a team manager in a quirky, cartoonish MOBA universe. The game features automated MOBA battles, where the outcome is determined by the heroes you choose, their stats, and the strategy you implement. Your goal is to assemble the strongest team, strategically place them on the battlefield, and lead them to victory.
 
 ## Core Concepts
