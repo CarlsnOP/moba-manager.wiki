@@ -1,5 +1,3 @@
-# Contribution Guidelines
-
 Welcome to the MOBA Manager project! We're excited that you're interested in contributing. Whether you're fixing bugs, adding new features, or improving documentation, your contributions are greatly appreciated. To ensure a smooth and productive collaboration, please follow these guidelines when contributing to the project.
 
 ## How to Contribute
