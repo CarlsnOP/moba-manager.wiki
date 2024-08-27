@@ -1,5 +1,3 @@
-# MOBA Manager Code of Conduct
-
 ## Introduction
 
 We believe that everyone in the MOBA Manager community should feel safe, respected, and included. This Code of Conduct outlines our expectations for behavior in our community spaces and the consequences for unacceptable behavior.
